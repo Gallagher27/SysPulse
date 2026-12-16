@@ -40,7 +40,7 @@ if [ "$1" = "dmg" ]; then
   echo "▶ 打包 $DMG …"
   mkdir -p build/dmg dist
   cp -R build/SysPulse.app build/dmg/
-  cp 安装说明.txt build/dmg/
+  cp 安装说明.txt Install-Guide.txt build/dmg/
   xattr -cr build/dmg
   ln -s /Applications build/dmg/Applications
   hdiutil create -volname "SysPulse" -srcfolder build/dmg -fs HFS+ -format UDZO -ov "$DMG" >build/hdiutil.log 2>&1 || { cat build/hdiutil.log; exit 1; }

@@ -1,3 +1,5 @@
+中文 | [English](README.en.md)
+
 # SysPulse
 
 原生 macOS 桌面系统监控组件。贴在壁纸之上、所有窗口之下，实时显示 CPU、GPU、内存、磁盘、网络、Wi‑Fi 协商速率和电池功率。

@@ -1,0 +1,48 @@
+SysPulse — desktop system monitor widget
+Live CPU, GPU, memory, disk, network, Wi-Fi link rate and battery power.
+
+
+[ Install ]
+Drag SysPulse into the Applications folder next to it,
+then open it from Applications. (It will not run straight from this installer window.)
+
+
+[ macOS blocks the first launch — allow it once ]
+This app is not notarized by Apple.
+1. When a "not opened / could not verify" message appears, click "Done"
+   (do not choose "Move to Trash").
+2. Open System Settings → Privacy & Security, scroll down to "Security",
+   find the SysPulse line and click "Open Anyway".
+3. Confirm with your login password. From then on it opens normally.
+
+On macOS 13 or 14 you can also right-click SysPulse in Applications → Open → Open.
+Only install a copy that comes from a source you trust.
+
+
+[ Using it ]
+The interface is in Chinese.
+· It sits on the desktop, below all windows, and has no Dock icon.
+· Round button at the top right: 详 shows the detailed layout, 简 goes back to simple.
+· Double-click: small → medium → large. Drag to move it.
+· Right-click menu:
+    尺寸            Size (小 small / 中 medium / 大 large)
+    版本            Layout (简易版 simple / 复杂版 detailed)
+    外观            Appearance (跟随系统 system / 浅色 light / 深色 dark)
+    刷新间隔        Refresh interval (秒 = seconds)
+    登录时自动启动  Launch at login
+    退出 SysPulse   Quit
+· Cannot find it? Open the app again and it comes to the front for a few seconds.
+· Launch at login is on by default.
+
+
+[ Uninstall ]
+Right-click the widget → untick 登录时自动启动 → choose 退出 SysPulse,
+then move SysPulse from Applications to the Trash.
+
+
+[ Requirements ]
+macOS 13 or later, Apple silicon or Intel.
+(The Intel build has not been tested on real Intel hardware; some readings,
+such as temperature and clock speed, show "—".)
+No admin rights needed, no network connections, and it does not read your
+Wi-Fi network name, so it never asks for location access.
